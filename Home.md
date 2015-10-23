@@ -18,5 +18,5 @@ Please direct any questions or issues regarding the application directly to me. 
 
 
 ----
-= Using The People Finder Application 
+#### Using The People Finder Application 
 http://www.youtube.com/watch?v=wXw77qbSIYc
